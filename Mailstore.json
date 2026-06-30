@@ -1,0 +1,83 @@
+{
+  "added": [
+    {
+      "definition@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('4b37268f-9f25-4f57-bb10-0f979ab9e88e')",
+      "enabled": true,
+      "presentationValues": []
+    },
+    {
+      "definition@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('3786cf9f-50bb-4a2c-9e4a-1640123adc0a')",
+      "enabled": true,
+      "presentationValues": []
+    },
+    {
+      "definition@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('4238ea87-b8ba-402e-be87-5ae9d05d7a3e')",
+      "enabled": true,
+      "presentationValues": [
+        {
+          "@odata.type": "#microsoft.graph.groupPolicyPresentationValueText",
+          "id": "044796f5-017a-44ab-b46a-9763154d360e",
+          "value": "1",
+          "presentation@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('4238ea87-b8ba-402e-be87-5ae9d05d7a3e')/presentations('c58c780e-4ade-4405-bd7d-6c4a21b6c99b')"
+        }
+      ]
+    },
+    {
+      "definition@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('1d55b349-bebf-4018-9df4-6b1d96f5eafa')",
+      "enabled": true,
+      "presentationValues": [
+        {
+          "@odata.type": "#microsoft.graph.groupPolicyPresentationValueText",
+          "id": "01b6bc14-d09d-49a9-8ffe-ae4c9edba29e",
+          "value": "1",
+          "presentation@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('1d55b349-bebf-4018-9df4-6b1d96f5eafa')/presentations('5e13d58d-903f-4a2a-bd8d-b02b31e0897d')"
+        }
+      ]
+    },
+    {
+      "definition@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('9cc679f9-f7ed-4224-a7fe-a71c5d977557')",
+      "enabled": true,
+      "presentationValues": [
+        {
+          "@odata.type": "#microsoft.graph.groupPolicyPresentationValueText",
+          "id": "e647df69-b4ca-4166-a915-90f4a23605ac",
+          "value": "%mailstoreurl%",
+          "presentation@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('9cc679f9-f7ed-4224-a7fe-a71c5d977557')/presentations('97bf1217-548d-4ae2-b517-05cd0b5bc031')"
+        }
+      ]
+    },
+    {
+      "definition@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('1d6bda3a-5a5f-41a2-b1fb-d7d55c20b3c1')",
+      "enabled": true,
+      "presentationValues": [
+        {
+          "@odata.type": "#microsoft.graph.groupPolicyPresentationValueText",
+          "id": "f3fd5543-0fc0-4ba7-ab32-c6dad5188b15",
+          "value": "%mailstoreurl%",
+          "presentation@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('1d6bda3a-5a5f-41a2-b1fb-d7d55c20b3c1')/presentations('5ea23eb1-7e53-4ddc-a32b-7fed79f3bba7')"
+        }
+      ]
+    },
+    {
+      "definition@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('b9c8236e-8b07-4374-a423-dee25c983dff')",
+      "enabled": true,
+      "presentationValues": [
+        {
+          "@odata.type": "#microsoft.graph.groupPolicyPresentationValueText",
+          "id": "fa8b7961-4d26-4be0-a9dd-dce2e5b52f37",
+          "value": "(System)",
+          "presentation@odata.bind": "https://graph.microsoft.com/beta/deviceManagement/groupPolicyDefinitions('b9c8236e-8b07-4374-a423-dee25c983dff')/presentations('4203c56a-dff2-4a53-9eea-231e7f621814')"
+        }
+      ]
+    }
+  ],
+  "updated": [],
+  "deletedIds": [],
+  "displayName": "Test - Device - MailStore ADMX Settings",
+  "description": "",
+  "Type": "Admin",
+  "GUID": "4ce5b94a-2188-486e-85d4-4f012da2bdcf",
+  "isSynced": false,
+  "reusableSettings": [],
+  "usage": []
+}
